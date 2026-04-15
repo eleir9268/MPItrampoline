@@ -480,7 +480,7 @@ static void *load_library(const char *const libname) {
 
   void *handle = NULL;
 
-#ifdef __APPLE__
+#if defined(__APPLE__) || defined(__QNX__)
 
   if (verbose)
     fprintf(stderr, "[MPItrampoline] Calling dlopen\n");
